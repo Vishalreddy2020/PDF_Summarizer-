@@ -1,0 +1,15 @@
+# PDF Summarizer - AWS Bedrock
+# Install new dependencies: pip install pdfplumber python-dotenv
+
+# AWS
+boto3>=1.42.0
+
+# PDF extraction
+PyPDF2>=3.0.0
+pdfplumber>=0.10.0
+
+# UI
+gradio>=5.0.0
+
+# Utilities
+python-dotenv>=1.0.0
